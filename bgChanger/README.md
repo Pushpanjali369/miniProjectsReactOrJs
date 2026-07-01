@@ -16,9 +16,8 @@ A simple React application that changes the background color and displays the se
 - JavaScript
 - Tailwind CSS
 
-## 📸 Screenshot
-
-![Background Changer](images/screenshot.png)
+## 📸 Screenshot bg changer
+![Background Changer](./src/bgcolor.png)
 
 
 
