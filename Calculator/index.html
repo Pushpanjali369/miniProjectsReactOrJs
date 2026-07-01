@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="outerBox">
+        <div class="ioBox">
+            <input type="text" id="inputBox" readonly>
+            <input type="text" id="outputBox" readonly>
+        </div>
+
+        <div class="btn-container">
+
+            <button class="btn" onclick="
+                inputDisplay = '';
+                document.querySelector('#inputBox').value = inputDisplay;
+                document.querySelector('#outputBox').value = '';
+            ">AC</button>
+
+            <button class="btn" onclick="
+                inputDisplay = inputDisplay.slice(0,-1);
+                document.querySelector('#inputBox').value = inputDisplay;
+            ">B</button>
+
+            <button class="btn" onclick="
+                inputDisplay = inputDisplay + '%';
+                document.querySelector('#inputBox').value = inputDisplay;
+            ">%</button>
+
+            <button class="btn" onclick="
+                inputDisplay = inputDisplay + '/';
+                document.querySelector('#inputBox').value = inputDisplay;
+            ">/</button><br>
+
+            <button class="btn" id="num" onclick="
+                inputDisplay = inputDisplay + '7';
+                document.querySelector('#inputBox').value = inputDisplay;
+            ">7</button>
+
+            <button class="btn" id="num" onclick="
+                inputDisplay = inputDisplay + '8';
+                document.querySelector('#inputBox').value = inputDisplay;
+            ">8</button>
+
+            <button class="btn" id="num" onclick="
+                inputDisplay = inputDisplay + '9';
+                document.querySelector('#inputBox').value = inputDisplay;
+            ">9</button>
+
+            <button class="btn" onclick="
+                inputDisplay = inputDisplay + '*';
+                document.querySelector('#inputBox').value = inputDisplay;
+            ">*</button><br>
+
+            <button class="btn" id="num" onclick="
+                inputDisplay = inputDisplay + '4';
+                document.querySelector('#inputBox').value = inputDisplay;
+            ">4</button>
+
+            <button class="btn" id="num" onclick="
+                inputDisplay = inputDisplay + '5';
+                document.querySelector('#inputBox').value = inputDisplay;
+            ">5</button>
+
+            <button class="btn" id="num" onclick="
+                inputDisplay = inputDisplay + '6';
+                document.querySelector('#inputBox').value = inputDisplay;
+            ">6</button>
+
+            <button class="btn" onclick="
+                inputDisplay = inputDisplay + '-';
+                document.querySelector('#inputBox').value = inputDisplay;
+            ">-</button><br>
+
+            <button class="btn" id="num" onclick="
+                inputDisplay = inputDisplay + '1';
+                document.querySelector('#inputBox').value = inputDisplay;
+            ">1</button>
+
+            <button class="btn" id="num" onclick="
+                inputDisplay = inputDisplay + '2';
+                document.querySelector('#inputBox').value = inputDisplay;
+            ">2</button>
+
+            <button class="btn" id="num" onclick="
+                inputDisplay = inputDisplay + '3';
+                document.querySelector('#inputBox').value = inputDisplay;
+            ">3</button>
+
+            <button class="btn" onclick="
+                inputDisplay = inputDisplay + '+';
+                document.querySelector('#inputBox').value = inputDisplay;
+            ">+</button><br>
+
+            <button class="btn">00</button>
+
+            <button class="btn" id="num" onclick="
+                inputDisplay = inputDisplay + '0';
+                document.querySelector('#inputBox').value = inputDisplay;
+            ">0</button>
+
+            <button class="btn" onclick="
+                inputDisplay = inputDisplay + '.';
+                document.querySelector('#inputBox').value = inputDisplay;
+            ">.</button>
+
+            <button class="btn" id="equal" onclick="
+                try{
+                    document.querySelector('#outputBox').value = eval(inputDisplay);
+                }
+                catch{
+                    document.querySelector('#outputBox').value = 'Error';
+                }
+            ">=</button>
+
+        </div>
+    </div>
+
+    <script>
+        let inputDisplay = '';
+    </script>
+
+</body>
+</html>

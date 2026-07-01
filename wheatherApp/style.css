@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    background-color: rgb(93, 124, 210);
+    width: 600px;
+    min-height: 500px;
+    height: auto;
+    text-align: center;
+    padding: 20px;
+    box-sizing: 10px 10px 20px rgba(0,0,0,0.6);
+    margin: 20px auto;
+    margin-top: 40px;
+    border-radius: 5px;
+} 
+
+.weather-data{
+    min-height: 280px;
+}
+
+form{
+    display: flex;
+    justify-content: space-between;
+    margin: 30px;
+    align-items: center;
+}
+
+form input[type="text"]{
+    padding: 12px;
+    font-size: 18px;
+    width: 70%;
+    border: none;
+    outline: none;
+    border-radius:10px;
+}
+
+form input[type="submit"]{
+    padding: 10px 20px;
+    border: none;
+    background-color: rgb(204, 151, 151);
+    color: aliceblue;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s ease-in;
+    
+}
+
+form input[type="submit"]:hover{
+    background-color: rgb(215, 103, 103);
+}
+.icon{
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.icon img{
+    width: 90px;
+    height: 90px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center center;
+    border-radius: 50px;
+}
+
+.temp{
+    font-size: 40px;
+    font-weight: 1000;
+    margin-top: 20px;
+    color: white;
+}
+
+.desc{
+    font-size: 30px;
+    font-weight: 700;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    color:white;
+}
+
+.details{
+    /* display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; */
+
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+.details>div{
+    font-size: 18px;
+    background-color: rgba(255,255,255,0.2);
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+    margin: 10px;
+    min-height: 40px;
+    text-align: center;
+    align-items: center;
+    flex: 1;
+}
+.details>div{
+    transform: translate(-5px);
+}

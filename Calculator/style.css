@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(23, 20, 20);
+
+    /* Center the calculator */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.outerBox {
+    height: 400px;
+    width: 300px;
+    border: 2px solid rgb(144, 127, 127);
+    border-radius: 10px;
+    background-color: rgb(23, 20, 20);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+}
+
+.ioBox {
+    width: 260px;
+    height: 75px;
+    margin: 10px auto;
+    background-color: rgb(32, 38, 38);
+    border: 1px solid rgb(103, 107, 99);
+}
+
+#inputBox,
+#outputBox {
+    width: 256px;
+    height: 32px;
+    border: none;
+    background-color: rgb(32, 38, 38);
+    color: rgb(206, 118, 10);
+    font-size: 20px;
+    padding: 2px;
+}
+
+#inputBox:focus,
+#outputBox:focus {
+    outline: none;
+}
+
+.btn-container {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.btn {
+    width: 50px;
+    height: 50px;
+    margin: 4px;
+    border: 1px solid rgb(103, 107, 99);
+    border-radius: 5px;
+    background-color: rgb(32, 38, 38);
+    color: rgb(206, 118, 10);
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background-color: rgb(52, 58, 58);
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+#equal {
+    background-color: rgb(206, 118, 10);
+    color: white;
+}
+
+#equal:hover {
+    background-color: rgb(224, 135, 25);
+}
+
+#num {
+    color: white;
+}
